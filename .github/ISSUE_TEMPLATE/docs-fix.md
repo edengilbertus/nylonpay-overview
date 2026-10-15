@@ -5,7 +5,7 @@ labels: docs
 ---
 
 **Page URL**
-<!-- e.g. https://docs.nylonpay.nilesquad.com/docs/sdk/collect-payment -->
+<!-- e.g. https://docs.nylonpay.com/docs/sdk/collect-payment -->
 
 **What’s wrong or missing?**
 

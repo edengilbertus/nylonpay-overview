@@ -4,8 +4,8 @@
 
 | | |
 |---|---|
-| **Website** | [nylonpay.nilesquad.com](https://nylonpay.nilesquad.com) |
-| **Docs** | [docs.nylonpay.nilesquad.com](https://docs.nylonpay.nilesquad.com/docs) |
+| **Website** | [nylonpay.com](https://nylonpay.com) |
+| **Docs** | [docs.nylonpay.com](https://docs.nylonpay.com/docs) |
 | **WhatsApp community** | [Join the group](https://chat.whatsapp.com/DNVS6PjCL0vLgx8rQJFFaF) |
 | **Spec** | [nylonpay-sdk-spec](https://github.com/nile-squad/specs/tree/main/nylonpay-sdk-spec) |
 
@@ -13,7 +13,7 @@ This repository is the **public hub** for Nylon Pay: SDK links, documentation, a
 
 ## Official SDKs
 
-Load the [integration skill](https://docs.nylonpay.nilesquad.com/docs/skills) for
+Load the [integration skill](https://docs.nylonpay.com/docs/skills) for
 flows and contracts, then the **SDK skill** (`SKILL.md`) for your language.
 
 | Language | Status | Package | Repository | SDK skill |
@@ -32,11 +32,11 @@ All SDKs follow the same [SDK specification](https://github.com/nile-squad/specs
 
 ## Quick links
 
-- [Quick start](https://docs.nylonpay.nilesquad.com/docs/quickstart)
-- [SDK reference](https://docs.nylonpay.nilesquad.com/docs/sdk)
-- [Coverage](https://docs.nylonpay.nilesquad.com/docs/coverage)
-- [Agent skills and example prompts](https://docs.nylonpay.nilesquad.com/docs/skills)
-- [API types](https://docs.nylonpay.nilesquad.com/docs/sdk/types)
+- [Quick start](https://docs.nylonpay.com/docs/quickstart)
+- [SDK reference](https://docs.nylonpay.com/docs/sdk)
+- [Coverage](https://docs.nylonpay.com/docs/coverage)
+- [Agent skills and example prompts](https://docs.nylonpay.com/docs/skills)
+- [API types](https://docs.nylonpay.com/docs/sdk/types)
 
 ## Want another language SDK?
 
@@ -44,7 +44,7 @@ Ask in the [WhatsApp community](https://chat.whatsapp.com/DNVS6PjCL0vLgx8rQJFFaF
 
 ## Fix or improve the docs
 
-Docs are published at [docs.nylonpay.nilesquad.com](https://docs.nylonpay.nilesquad.com/docs).
+Docs are published at [docs.nylonpay.com](https://docs.nylonpay.com/docs).
 
 1. Prefer a clear report: page URL + what is wrong or missing.
 2. [Open a docs issue](https://github.com/nile-squad/nylonpay-overview/issues/new?labels=docs&template=docs-fix.md) on this repo, **or**
@@ -54,4 +54,4 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md).
 
 ## Built by
 
-[Nile Squad](https://nilesquad.com) · [nylonpay.nilesquad.com](https://nylonpay.nilesquad.com)
+[Nile Squad](https://nilesquad.com) · [nylonpay.com](https://nylonpay.com)

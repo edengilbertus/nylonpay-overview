@@ -11,7 +11,7 @@ Include: language, runtime version, and whether you can help implement against t
 
 ## Report a docs problem
 
-1. Note the page URL (for example `https://docs.nylonpay.nilesquad.com/docs/sdk/collect-payment`).
+1. Note the page URL (for example `https://docs.nylonpay.com/docs/sdk/collect-payment`).
 2. [Open a docs issue](https://github.com/nile-squad/nylonpay-overview/issues/new?labels=docs&template=docs-fix.md) with what is wrong or missing.
 3. Or ask on [WhatsApp](https://chat.whatsapp.com/DNVS6PjCL0vLgx8rQJFFaF).
 
@@ -25,12 +25,12 @@ Work in the language repo:
 | Python | https://github.com/nile-squad/nylonpay-py | https://github.com/nile-squad/nylonpay-py/blob/main/SKILL.md |
 | PHP | https://github.com/nile-squad/nylonpay-php | https://github.com/nile-squad/nylonpay-php/blob/main/SKILL.md |
 
-Integration flows (all languages): https://docs.nylonpay.nilesquad.com/docs/skills
+Integration flows (all languages): https://docs.nylonpay.com/docs/skills
 
 Follow that repo’s README and the shared [SDK specification](https://github.com/nile-squad/specs/blob/main/nylonpay-sdk-spec/spec.md).
 
 ## Community
 
 - WhatsApp: https://chat.whatsapp.com/DNVS6PjCL0vLgx8rQJFFaF
-- Website: https://nylonpay.nilesquad.com
-- Docs: https://docs.nylonpay.nilesquad.com/docs
+- Website: https://nylonpay.com
+- Docs: https://docs.nylonpay.com/docs
