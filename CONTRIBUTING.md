@@ -1,6 +1,6 @@
 # Contributing to Nylon Pay (public hub)
 
-Thanks for helping. This repo is the **overview hub**, not where SDK source lives.
+Thanks for helping. This repo is the **overview hub**; SDK source lives in the language-specific repositories below.
 
 ## Request a language SDK
 

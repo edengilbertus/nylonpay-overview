@@ -9,7 +9,7 @@
 | **WhatsApp community** | [Join the group](https://chat.whatsapp.com/DNVS6PjCL0vLgx8rQJFFaF) |
 | **Spec** | [nylonpay-sdk-spec](https://github.com/nile-squad/specs/tree/main/nylonpay-sdk-spec) |
 
-This repository is the **public hub** for Nylon Pay: SDK links, documentation, and community. Implementation work lives in the language-specific SDK repositories listed below.
+Find our official SDKs, documentation, and community links below. Implementation work lives in the language-specific SDK repositories listed below.
 
 ## Official SDKs
 
@@ -21,12 +21,12 @@ flows and contracts, then the **SDK skill** (`SKILL.md`) for your language.
 | TypeScript | **Available** (reference) | [`@nile-squad/nylonpay-ts`](https://www.npmjs.com/package/@nile-squad/nylonpay-ts) | [nylonpay-ts](https://github.com/nile-squad/nylonpay-ts) | [SKILL.md](https://github.com/nile-squad/nylonpay-ts/blob/main/SKILL.md) |
 | Python | **Available** | [`nylonpay-py`](https://pypi.org/project/nylonpay-py/) | [nylonpay-py](https://github.com/nile-squad/nylonpay-py) | [SKILL.md](https://github.com/nile-squad/nylonpay-py/blob/main/SKILL.md) |
 | PHP | **Available** (alpha) | [`nile-squad/nylonpay-php`](https://packagist.org/packages/nile-squad/nylonpay-php) | [nylonpay-php](https://github.com/nile-squad/nylonpay-php) | [SKILL.md](https://github.com/nile-squad/nylonpay-php/blob/main/SKILL.md) |
-| Go | **In pipeline** | — | Coming soon | — |
-| C# | **In pipeline** | — | Coming soon | — |
-| Rust | Planned | — | — | — |
-| Java | Planned | — | — | — |
-| Kotlin | Planned | — | — | — |
-| Elixir | Planned | — | — | — |
+| Go | **In pipeline** | - | Coming soon | - |
+| C# | **In pipeline** | - | Coming soon | - |
+| Rust | Planned | - | - | - |
+| Java | Planned | - | - | - |
+| Kotlin | Planned | - | - | - |
+| Elixir | Planned | - | - | - |
 
 All SDKs follow the same [SDK specification](https://github.com/nile-squad/specs/blob/main/nylonpay-sdk-spec/spec.md). Naming is idiomatic per language (`collectPayment` vs `collect_payment`).
 
