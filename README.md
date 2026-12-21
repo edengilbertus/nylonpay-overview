@@ -20,13 +20,18 @@ flows and contracts, then the **SDK skill** (`SKILL.md`) for your language.
 |----------|--------|---------|------------|-----------|
 | TypeScript | **Available** (reference) | [`@nile-squad/nylonpay-ts`](https://www.npmjs.com/package/@nile-squad/nylonpay-ts) | [nylonpay-ts](https://github.com/nile-squad/nylonpay-ts) | [SKILL.md](https://github.com/nile-squad/nylonpay-ts/blob/main/SKILL.md) |
 | Python | **Available** | [`nylonpay-py`](https://pypi.org/project/nylonpay-py/) | [nylonpay-py](https://github.com/nile-squad/nylonpay-py) | [SKILL.md](https://github.com/nile-squad/nylonpay-py/blob/main/SKILL.md) |
-| PHP | **Available** (alpha) | [`nile-squad/nylonpay-php`](https://packagist.org/packages/nile-squad/nylonpay-php) | [nylonpay-php](https://github.com/nile-squad/nylonpay-php) | [SKILL.md](https://github.com/nile-squad/nylonpay-php/blob/main/SKILL.md) |
-| Go | **In pipeline** | - | Coming soon | - |
+| PHP | **Available** | [`nile-squad/nylonpay-php`](https://packagist.org/packages/nile-squad/nylonpay-php) | [nylonpay-php](https://github.com/nile-squad/nylonpay-php) | [SKILL.md](https://github.com/nile-squad/nylonpay-php/blob/main/SKILL.md) |
+| Go | **Available** | `github.com/nile-squad/nylonpay-go` | [nylonpay-go](https://github.com/nile-squad/nylonpay-go) | [SKILL.md](https://github.com/nile-squad/nylonpay-go/blob/main/SKILL.md) |
+| Kotlin / Java | **Available** | `com.github.nile-squad:nylonpay-kt` | [nylonpay-kt](https://github.com/nile-squad/nylonpay-kt) | [SKILL.md](https://github.com/nile-squad/nylonpay-kt/blob/main/SKILL.md) |
 | C# | **In pipeline** | - | Coming soon | - |
 | Rust | Planned | - | - | - |
-| Java | Planned | - | - | - |
-| Kotlin | Planned | - | - | - |
 | Elixir | Planned | - | - | - |
+
+## Plugins & Integrations
+
+| Platform | Status | Repository |
+|----------|--------|------------|
+| WooCommerce (WordPress) | **Available** | [nylonpay-wp](https://github.com/nile-squad/nylonpay-wp) |
 
 All SDKs follow the same [SDK specification](https://github.com/nile-squad/specs/blob/main/nylonpay-sdk-spec/spec.md). Naming is idiomatic per language (`collectPayment` vs `collect_payment`).
 
