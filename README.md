@@ -22,12 +22,12 @@ flows and contracts, then the **SDK skill** (`SKILL.md`) for your language.
 | Python | **Available** | [`nylonpay-py`](https://pypi.org/project/nylonpay-py/) | [nylonpay-py](https://github.com/nile-squad/nylonpay-py) | [SKILL.md](https://github.com/nile-squad/nylonpay-py/blob/main/SKILL.md) |
 | PHP | **Available** | [`nile-squad/nylonpay-php`](https://packagist.org/packages/nile-squad/nylonpay-php) | [nylonpay-php](https://github.com/nile-squad/nylonpay-php) | [SKILL.md](https://github.com/nile-squad/nylonpay-php/blob/main/SKILL.md) |
 | Go | **Available** | `github.com/nile-squad/nylonpay-go` | [nylonpay-go](https://github.com/nile-squad/nylonpay-go) | [SKILL.md](https://github.com/nile-squad/nylonpay-go/blob/main/SKILL.md) |
-| Kotlin / Java | **Available** | `com.github.nile-squad:nylonpay-kt` | [nylonpay-kt](https://github.com/nile-squad/nylonpay-kt) | [SKILL.md](https://github.com/nile-squad/nylonpay-kt/blob/main/SKILL.md) |
-| C# | **In pipeline** | - | Coming soon | - |
+| Kotlin / Java | **Available** | `com.github.nile-squad:nylonpay-kt` (JitPack) | [nylonpay-kt](https://github.com/nile-squad/nylonpay-kt) | [SKILL.md](https://github.com/nile-squad/nylonpay-kt/blob/main/SKILL.md) |
+| C# / .NET | **Available** (pre-release) | `NylonPay` (NuGet, pending publish) | [NylonPay-Dotnet](https://github.com/nile-squad/NylonPay-Dotnet) | [SKILL.md](https://github.com/nile-squad/NylonPay-Dotnet/blob/master/SKILL.md) |
 | Rust | Planned | - | - | - |
 | Elixir | Planned | - | - | - |
 
-## Plugins & Integrations
+## Official Plugins
 
 | Platform | Status | Repository |
 |----------|--------|------------|
