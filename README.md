@@ -26,7 +26,7 @@ flows and contracts, then the **SDK skill** (`SKILL.md`) for your language.
 | C# / .NET | **Available** (pre-release) | `NylonPay` (NuGet, pending publish) | [NylonPay-Dotnet](https://github.com/nile-squad/NylonPay-Dotnet) | [SKILL.md](https://github.com/nile-squad/NylonPay-Dotnet/blob/master/SKILL.md) |
 | Rust | **Available** | [`nylonpay`](https://crates.io/crates/nylonpay) (`0.1.0`) | [nylonpay-rs](https://github.com/nile-squad/nylonpay-rs) | [SKILL.md](https://github.com/nile-squad/nylonpay-rs/blob/main/SKILL.md) |
 | Elixir | **Available** | [`nylonpay`](https://hex.pm/packages/nylonpay) (`0.1.0`) | [nylonpay-ex](https://github.com/nile-squad/nylonpay-ex) | [SKILL.md](https://github.com/nile-squad/nylonpay-ex/blob/main/SKILL.md) |
-| Dart | **Available** (pre-release) | `nylonpay` (`v0.1.0`, pub.dev pending) | [nylonpay-dart](https://github.com/nile-squad/nylonpay-dart) | [SKILL.md](https://github.com/nile-squad/nylonpay-dart/blob/main/SKILL.md) |
+| Dart | **Available** | [`nylonpay`](https://pub.dev/packages/nylonpay) (`0.1.0`) | [nylonpay-dart](https://github.com/nile-squad/nylonpay-dart) | [SKILL.md](https://github.com/nile-squad/nylonpay-dart/blob/main/SKILL.md) |
 
 ## Official Plugins
 
